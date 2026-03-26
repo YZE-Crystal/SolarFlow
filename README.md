@@ -1,4 +1,4 @@
-# Perovskite PCE Prediction Pipeline — V3
+# Perovskite PCE Prediction Pipeline 
 
 A multi-branch machine learning pipeline for predicting the **Power Conversion Efficiency (PCE)** of perovskite solar cells.
 
